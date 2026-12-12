@@ -1,4 +1,4 @@
-## Hi there 👋
+## Mechatronics Engineering
 
 <!--
 **Neeesio/Neeesio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
